@@ -48,8 +48,6 @@ src/
 └── ...
 ```
 
-> *A estrutura pode variar conforme a organização adotada durante o desenvolvimento.*
-
 ---
 
 ## 🎯 Objetivo
@@ -58,7 +56,7 @@ Consolidar os conhecimentos adquiridos na disciplina por meio da implementação
 
 ---
 
-## 👨‍💻 Autor
+## 👨‍💻 Autores
 
-**Jonas**  
-Estudante de Ciência da Computação
+**Jonas Martins e Richard Araujo**  
+Estudantes de Ciência da Computação
