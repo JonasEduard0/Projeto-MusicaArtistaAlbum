@@ -1,6 +1,6 @@
-# 🎵 MusicaArtistaAlbum
+# 🎵 Gerenciador de Músicas
 
-Projeto final desenvolvido para a disciplina de **Programação Orientada a Objetos (POO)** utilizando **Java** e **Apache NetBeans**.
+Projeto final desenvolvido para a disciplina de **Programação Orientada a Objetos (POO)** utilizando **Java** no **Apache NetBeans**.
 
 O sistema simula o gerenciamento de **músicas**, **artistas** e **álbuns**, permitindo o cadastro, edição, pesquisa e exclusão de informações por meio de uma interface gráfica desenvolvida com **Java Swing**.
 
@@ -32,21 +32,8 @@ O principal objetivo do projeto foi aplicar, de forma prática, os conceitos est
 ## 🛠️ Tecnologias
 
 - Java
-- Java Swing
+- Swing
 - Apache NetBeans
-
----
-
-## 📂 Estrutura do projeto
-
-```text
-src/
-├── model/         # Classes do modelo (Música, Artista, Álbum...)
-├── controller/    # Controladores (MVC)
-├── view/          # Interfaces gráficas (JFrame/JDialog)
-├── tablemodel/    # AbstractTableModel
-└── ...
-```
 
 ---
 
